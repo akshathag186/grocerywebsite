@@ -1,0 +1,250 @@
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:16] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /static/css/bootstrap.min.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /static/js/custom/dashboard.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /static/css/sidebar-menu.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /static/css/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /static/css/custom.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /static/js/packages/jquery.min.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /static/js/custom/common.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /static/images/bg.jpg HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:17] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:29] "GET /new-order HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:29] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:29] "[33mGET /static/js/custom/order.js HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:29] "GET /static/css/style.css?v=1.0 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:29] "GET /static/css/custom.css?v=1.3.3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:29] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:29] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:50:29] "[36mGET /static/images/bg.jpg HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\aksha\\OneDrive\\Documents\\grocerystoremanagementwebsiteaksh\\products_dao.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "[36mGET /static/js/custom/dashboard.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "[36mGET /static/images/bg.jpg HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:21] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:26] "GET /new-order HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:26] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:26] "[33mGET /static/js/custom/order.js HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:26] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:26] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:26] "[36mGET /static/css/custom.css?v=1.3.3 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:26] "[36mGET /static/css/style.css?v=1.0 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 22:54:26] "[36mGET /static/images/bg.jpg HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\aksha\\OneDrive\\Documents\\grocerystoremanagementwebsiteaksh\\products_dao.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug: * Detected change in 'c:\\Users\\aksha\\OneDrive\\Documents\\grocerystoremanagementwebsiteaksh\\products_dao.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug: * Detected change in 'c:\\Users\\aksha\\OneDrive\\Documents\\grocerystoremanagementwebsiteaksh\\products_dao.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "[36mGET /static/js/custom/dashboard.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "[36mGET /static/images/bg.jpg HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:55] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "GET /manage-products HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "GET /static/js/packages/bootstrap.min.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "GET /static/js/custom/manage-product.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:logging_config:Entering get_all_products method
+INFO:logging_config:Successfully got all products.
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:00:58] "GET /getProducts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:04] "[35m[1mPOST /deleteProduct HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:09] "GET /getUOM HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:16] "GET /new-order HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:16] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:16] "[33mGET /static/js/custom/order.js HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:16] "[36mGET /static/css/style.css?v=1.0 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:16] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:16] "[36mGET /static/css/custom.css?v=1.3.3 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:16] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:01:16] "[36mGET /static/images/bg.jpg HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\aksha\\OneDrive\\Documents\\grocerystoremanagementwebsiteaksh\\sql_connection.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:47] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:47] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:47] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:47] "[36mGET /static/js/custom/dashboard.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:47] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:47] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:47] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:47] "[36mGET /static/images/bg.jpg HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:48] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:48] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "GET /manage-products HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "[36mGET /static/js/custom/manage-product.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "[36mGET /static/js/packages/bootstrap.min.js HTTP/1.1[0m" 304 -
+INFO:logging_config:Entering get_all_products method
+INFO:logging_config:Successfully got all products.
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:52] "GET /getProducts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:04:59] "[35m[1mPOST /deleteProduct HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:09] "[35m[1mPOST /deleteProduct HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "GET /manage-products HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "[36mGET /static/js/custom/manage-product.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "[36mGET /static/js/packages/bootstrap.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:logging_config:Entering get_all_products method
+INFO:logging_config:Successfully got all products.
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:11] "GET /getProducts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:15] "GET /getUOM HTTP/1.1" 200 -
+INFO:logging_config:Entering insert_new_product method
+INFO:logging_config:Product inserted successfully. Last row ID: 4
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "POST /insertProduct HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "GET /manage-products HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "[36mGET /static/js/packages/bootstrap.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "[36mGET /static/js/custom/manage-product.js HTTP/1.1[0m" 304 -
+INFO:logging_config:Entering get_all_products method
+INFO:logging_config:Successfully got all products.
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:33] "GET /getProducts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Aug/2025 23:05:43] "[35m[1mPOST /deleteProduct HTTP/1.1[0m" 500 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:07] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:07] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:07] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:07] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:08] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:08] "[36mGET /static/js/custom/dashboard.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:08] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:08] "[36mGET /static/images/bg.jpg HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:08] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:08] "GET /getAllOrders HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:22] "GET /new-order HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:22] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:22] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:22] "[33mGET /static/js/custom/order.js HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:22] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:22] "[36mGET /static/css/custom.css?v=1.3.3 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:22] "[36mGET /static/css/style.css?v=1.0 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:22] "[36mGET /static/images/bg.jpg HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "GET /manage-products HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "[36mGET /static/js/custom/manage-product.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "[36mGET /static/js/packages/bootstrap.min.js HTTP/1.1[0m" 304 -
+INFO:logging_config:Entering get_all_products method
+INFO:logging_config:Successfully got all products.
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:29] "GET /getProducts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:35] "POST /deleteProduct HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:35] "GET /manage-products HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:35] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:35] "[36mGET /static/css/sidebar-menu.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:35] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:35] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:35] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:35] "[36mGET /static/js/custom/manage-product.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:36] "[36mGET /static/js/packages/bootstrap.min.js HTTP/1.1[0m" 304 -
+INFO:logging_config:Entering get_all_products method
+INFO:logging_config:Successfully got all products.
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:36] "GET /getProducts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:46] "GET /new-order HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:46] "[36mGET /static/css/bootstrap.min.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:46] "[33mGET /static/js/custom/order.js HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:46] "[36mGET /static/css/custom.css?v=1.3.3 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:46] "[36mGET /static/css/style.css?v=1.0 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:46] "[36mGET /static/js/packages/jquery.min.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [19/Aug/2025 00:06:46] "[36mGET /static/js/custom/common.js HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\aksha\\OneDrive\\Documents\\grocerystoremanagementwebsiteaksh\\products_dao.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-792-579
